@@ -12,6 +12,14 @@
 
 ## Side Navigation Menu - Authenticated User
 
+![image](https://github.com/gisales92/formy-mcformface/assets/89956996/59afccb2-5c03-42a4-8f9f-e03894fff746)
+
+- "Drafts" refers to forms that the user has created, but not published/sent to others yet
+- "Published" refers to forms that the user has created and sent to others
+- "Requests" refers to forms created by other users, that have been sent to the current user to fill out
+
+Above wording not finalized and subject to changes
+
 ## User Dashboard
 
 ## Form Builder + Editor
