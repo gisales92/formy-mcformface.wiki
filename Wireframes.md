@@ -6,6 +6,8 @@
 
 ## Top Navigation Bar - Authenticated User
 
+![image](https://github.com/gisales92/formy-mcformface/assets/89956996/6161b29e-18bf-424c-ad39-7478e5f1512d)
+
 ## Side Navigation Menu - Authenticated User
 
 ## User Dashboard
