@@ -26,7 +26,7 @@ Above wording not finalized and subject to changes
 
 ## Form Builder + Editor
 
-![image](https://github.com/gisales92/formy-mcformface/assets/89956996/7e31a888-0fdc-4d60-874e-e1372e9ba370)
+![image](https://github.com/gisales92/formy-mcformface/assets/89956996/7794b26a-a89d-4c28-a5ab-c3af35fc61c0)
 
 ## Delete Form Modal
 
