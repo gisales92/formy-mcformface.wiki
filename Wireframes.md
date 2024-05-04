@@ -12,7 +12,7 @@
 
 ## Side Navigation Menu - Authenticated User
 
-![image](https://github.com/gisales92/formy-mcformface/assets/89956996/59afccb2-5c03-42a4-8f9f-e03894fff746)
+![image](https://github.com/gisales92/formy-mcformface/assets/89956996/f9677cb5-7e6f-469a-9004-2d0d20bda289)
 
 - "Drafts" refers to forms that the current user has created, but not published/sent to others yet
 - "Published" refers to forms that the current user has created, finalized, and sent to others
