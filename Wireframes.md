@@ -22,6 +22,8 @@ Above wording not finalized and subject to changes
 
 ## User Dashboard
 
+![image](https://github.com/gisales92/formy-mcformface/assets/89956996/06019dd2-c5a4-468a-98dc-e74c422e7791)
+
 ## Form Builder + Editor
 
 ## Delete Form Modal
