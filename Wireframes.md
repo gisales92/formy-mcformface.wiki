@@ -30,6 +30,8 @@ Above wording not finalized and subject to changes
 
 ## Create + Edit Question Modal
 
+![image](https://github.com/gisales92/formy-mcformface/assets/89956996/c256e7a2-1e21-48d0-bf54-2989f9d24771)
+
 ## Delete Form Modal
 
 ## Publish Form Modal
