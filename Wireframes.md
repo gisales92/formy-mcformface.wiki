@@ -34,6 +34,8 @@ Above wording not finalized and subject to changes
 
 ## Delete Form Modal
 
+![image](https://github.com/gisales92/formy-mcformface/assets/89956996/193ea385-5ec9-405c-8947-c65e32433f5c)
+
 ## Publish Form Modal
 
 ## View Form Responses
