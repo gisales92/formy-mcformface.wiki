@@ -38,6 +38,8 @@ Above wording not finalized and subject to changes
 
 ## Publish Form Modal
 
+![image](https://github.com/gisales92/formy-mcformface/assets/89956996/98e881a3-9e37-494d-b74b-4d76305e3588)
+
 ## View Form Responses
 
 ## Send Form Modal
