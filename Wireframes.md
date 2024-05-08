@@ -47,3 +47,5 @@ Above wording not finalized and subject to changes
 ![image](https://github.com/gisales92/formy-mcformface/assets/89956996/52addaf0-c0df-4350-90e6-43a09be259fe)
 
 ## Close Form Modal
+
+![image](https://github.com/gisales92/formy-mcformface/assets/89956996/f83481ed-9624-40c6-956e-2719ed74347d)
