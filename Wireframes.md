@@ -44,6 +44,6 @@ Above wording not finalized and subject to changes
 
 ## Send Form Modal
 
-![image](https://github.com/gisales92/formy-mcformface/assets/89956996/a36ebb5b-60ed-4b7e-b6f7-dfb77539f60a)
+![image](https://github.com/gisales92/formy-mcformface/assets/89956996/52addaf0-c0df-4350-90e6-43a09be259fe)
 
 ## Close Form Modal
