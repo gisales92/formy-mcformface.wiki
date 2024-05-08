@@ -1,2 +1,1 @@
-![image](https://github.com/gisales92/formy-mcformface/assets/89956996/4e3ec9bb-239d-47a0-b475-2ce35bc23d1c)
-
+![image](https://github.com/gisales92/formy-mcformface/assets/89956996/7cc24b74-6628-47cb-9baf-c7376cb4e57e)
