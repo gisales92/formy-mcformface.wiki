@@ -42,6 +42,10 @@ Above wording not finalized and subject to changes
 
 ## View Form Responses
 
+![image](https://github.com/gisales92/formy-mcformface/assets/89956996/e58ecf42-33ca-4267-aada-f1e0bac0b632)
+
+![image](https://github.com/gisales92/formy-mcformface/assets/89956996/b6c98a15-a5d5-41ab-b0a6-6395a84cd951)
+
 ## Send Form Modal
 
 ![image](https://github.com/gisales92/formy-mcformface/assets/89956996/52addaf0-c0df-4350-90e6-43a09be259fe)
